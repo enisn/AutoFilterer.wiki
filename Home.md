@@ -2,10 +2,10 @@ Welcome to the AutoFilterer wiki!
 
 Topics:
 - Getting Started
-	- [Set-Up]()
+	- [Set-Up](Set-Up)
 
 - Usage
-	- [Basics]()
-	- [String Comparisons]()
-	- [Working with Range]()
-	- [Pagination]()
+	- [Basics](Basics)
+	- [String Comparisons](String-Comparisons)
+	- [Working with Range](Working-with-Range)
+	- [Pagination](Pagination)
