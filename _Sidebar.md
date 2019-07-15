@@ -1,3 +1,5 @@
+Welcome to the AutoFilterer wiki!
+
 Topics:
 - Getting Started
 	- [Set-Up](Set-Up)
@@ -7,3 +9,7 @@ Topics:
 	- [String Comparisons](String-Comparisons)
 	- [Working with Range](Working-with-Range)
 	- [Pagination](Pagination)
+
+- Customization
+	- [QueryString](Customization-of-QueryString)
+	- [Pagination Parameters](Customizing-Pagination-Parameters)
