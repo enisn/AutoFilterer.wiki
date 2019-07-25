@@ -34,7 +34,7 @@ public class BlogFilterDto : FilterBase<Blog>
 {
     public int? CategoryId { get; set; }
     public int? Priority { get; set; }
-    [StringFilterOptionsAttribute(StringFilterOption.Contains)]
+    [StringFilterOptions(StringFilterOption.Contains)]
     public string Title { get; set; }
     public bool? IsPublished { get; set; }
 }
