@@ -37,8 +37,8 @@ public class BlogFilterDto : FilterBase<Blog>
 
 
   * `/Blogs?Priority.Min=4`
-  * `/Blogs?PublishDate.Max=01.05.2019` 
-    _// Depends on CultureInfo. If you're using Request Localization, each client must send by its own datetime format__
   * `/Blogs?Priority.Min=3&Priority.Max=5`
+  * `/Blogs?PublishDate.Max=01.05.2019` 
+    _// Depends on CultureInfo. If you're using Request Localization, each client must send by its own datetime format_
 
 ***
