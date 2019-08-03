@@ -33,7 +33,7 @@ public class BlogsController : ControllerBase
     {
         using(var db = new MyDbContext())
         {
-            var blogList = filter.ApplyFilterTo(db.Blogs).ToList();
+            var blogList = db.Blogs.ApplyFilter(filter).ToList();
             return Ok(blogList);
         }
     }
