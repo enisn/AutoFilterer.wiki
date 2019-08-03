@@ -30,8 +30,7 @@ public class BlogsController : ControllerBase
         using(var db = new MyDbContext())
         {
             // You just need to apply an ordering before calling ApplyFilterTo() method
-            var query = db.Blogs.OrderByDescending(o => o.PublishDate);
-            var blogList = filter.ApplyFilterTo(query).ToList();
+            var blogList = db.Blogs.OrderByDescending(o => o.PublishDate).ApplyFilter(filter).ToList();
             return Ok(blogList);
         }
     }
