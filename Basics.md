@@ -44,7 +44,7 @@ public class BlogsController : ControllerBase
 
   * `/Blogs?IsPublished=False`
   * `/Blogs?CategoryId=4`
-  * `/Blogs?`Priority=4`
+  * `/Blogs?Priority=4`
   * `/Blogs?IsPublished=True&Priority=1`
   * `/Blogs?IsPublished=True&Priority=5&CategoryId=1`
 
