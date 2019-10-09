@@ -48,3 +48,7 @@ pulic class CommentFilterDto : FilterBase
 
     - `Blogs?Comments.Language=en`
     - `Blogs?comments.language=en&message=awesome`
+
+
+# One-To-One
+*To be added...*
