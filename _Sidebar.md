@@ -10,6 +10,8 @@ Topics:
 	- [Working with Range](Working-with-Range)
 	- [Pagination](Pagination)
 
+	- [Relational Queries](Relational-Queries)
+
 - Customization
 	- [QueryString](Customization-of-QueryString)
 	- [Pagination Parameters](Customizing-Pagination-Parameters)
