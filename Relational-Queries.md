@@ -14,7 +14,6 @@ pulic class Blog
     public int CategoryId { get; set; }
     public string Title { get; set; } 
     public ICollection<Comment> Comments { get; set; } // We'll work on this field
-    public Category Category { get; set; }
 }
 pulic class Comment
 {
