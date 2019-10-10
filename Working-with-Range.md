@@ -1,8 +1,8 @@
 # Working With Range
 
-You may want to search a range like bwetween two DateTimes or numbers.
+You may want to search a range like between two DateTimes or numbers.
 
-- The Model is same with previous sample:
+- The Model is same as previous sample:
 
 ```csharp
 public class Blog
