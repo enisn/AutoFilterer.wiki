@@ -13,6 +13,7 @@ pulic class Blog
     public virtual ICollection<Comment> Comments { get; set; }
     public virtual Author Author { get; set; } 
 }
+```
 
 ---
 
