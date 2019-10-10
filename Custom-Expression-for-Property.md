@@ -13,30 +13,7 @@ pulic class Blog
     public virtual ICollection<Comment> Comments { get; set; }
     public virtual Author Author { get; set; } 
 }
-```
-- Comment.cs
-```csharp
-pulic class Comment
-{
-    public string CommentId { get; set; }
-    public string BlogId { get; set; }
-    public string Language { get; set; }
-    public string Message { get; set; } 
-    public virtual Blog Blog { get; set; }
-}
-```
-- Author.cs
-```csharp
-pulic class Author
-{
-    public string AuthorId{ get; set; }
-    public string BlogId { get; set; }
-    public DateTime RegisterDate { get; set; }
-    public string FullName{ get; set; }
-    public bool IsPremium { get; set; }
-    public virtual Blog Blog { get; set; }
-}
-```
+
 ---
 
 # Attributes
