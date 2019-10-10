@@ -78,7 +78,7 @@ public class SearchDto : FilterBase
 public class SearchDto : FilterBase
 {
     [FromQuery(Name = "q")]
-    [BlogSearchAttribute]
+    [BlogSearchAttribute] // <-- Place here
     public string Search { get; set; }
 }
 ```
