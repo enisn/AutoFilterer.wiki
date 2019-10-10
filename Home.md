@@ -9,6 +9,7 @@ Topics:
 	- [String Comparisons](String-Comparisons)
 	- [Working with Range](Working-with-Range)
 	- [Pagination](Pagination)
+	- [Nested-Relational Queries](Nested-Relational-Queries)
 
 - Customization
 	- [QueryString](Customization-of-QueryString)
