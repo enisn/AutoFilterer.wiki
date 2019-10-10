@@ -13,6 +13,13 @@ Topics:
 
 	- [Nested-Relational Queries](Nested-Relational-Queries)
 
+- Samples
+	- [Using Without AspNet](Using-Without-AspNet)
+	- Filtering on arrays
+
 - Customization
 	- [QueryString](Customization-of-QueryString)
 	- [Pagination Parameters](Customizing-Pagination-Parameters)
+
+- Advanced Customization
+	- [Custom Expression for Property](Custom-Expression-for-Property)
