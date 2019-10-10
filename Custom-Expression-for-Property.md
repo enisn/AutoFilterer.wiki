@@ -60,3 +60,8 @@ public class SearchDto : FilterBase
     public string Search { get; set; }
 }
 ```
+
+---
+
+# Types
+You can create your own type with own expression generation like [Range<T>](/enisn/AutoFilterer/blob/master/src/AutoFilterer/Types/Range.cs) object. Just create your class, inherit and implement `IFilterableType` interface. Autfilterer will use your implemented `BuildExpression()` method.
