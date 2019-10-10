@@ -3,7 +3,7 @@
 
 
 ```csharp
-//		Inherit from PaginationFilterBase
+//	Inherit from PaginationFilterBase
 public class BlogFilterDto : PaginationFilterBase<Blog>
 {
     public int? CategoryId { get; set; }
