@@ -3,6 +3,7 @@
 
 
 ```csharp
+//		Inherit from PaginationFilterBase
 public class BlogFilterDto : PaginationFilterBase<Blog>
 {
     public int? CategoryId { get; set; }
@@ -10,12 +11,6 @@ public class BlogFilterDto : PaginationFilterBase<Blog>
     public string Title { get; set; }
     public bool? IsPublished { get; set; }
     public Range<DateTime> PublishDate { get; set; }
-
-    [FromQuery(Name = "p")] // <-- you can set querystring name
-    public override int Page { get => base.Page; set => base.Page = value; }
-
-    [FromQuery(Name = "limit")]
-    public override int PerPage { get => base.PerPage; set => base.PerPage = value; }
 }
 ```
 
