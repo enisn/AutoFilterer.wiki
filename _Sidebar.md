@@ -13,9 +13,8 @@ Topics:
 
 	- [Nested-Relational Queries](Nested-Relational-Queries)
 
-- Samples
+- Other
 	- [Using Without AspNet](Using-Without-AspNet)
-	- Filtering on arrays
 
 - Customization
 	- [QueryString](Customization-of-QueryString)
@@ -23,3 +22,5 @@ Topics:
 
 - Advanced Customization
 	- [Custom Expression for Property](Custom-Expression-for-Property)
+		- [Attributes](Custom-Expression-for-Property#attributes)
+		- [Types](Custom-Expression-for-Property#types)
