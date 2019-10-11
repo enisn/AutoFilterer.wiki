@@ -12,7 +12,7 @@ Topics:
 
 
 	- [Nested-Relational Queries](Nested-Relational-Queries)
-	- [Combine Parameters (Or/And)](Combine-Parameters-(Or-And))
+	- [Combine Parameters (OR / AND)](Combine-Parameters-(Or-And))
 - Other
 	- [Using Without AspNet](Using-Without-AspNet)
 
