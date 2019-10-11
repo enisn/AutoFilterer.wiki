@@ -59,6 +59,7 @@ public class BlogsController : ControllerBase
         using(var db = new MyDbContext())
         {
             filter.CombineWith = CombineType.Or; // <-- Can be defined here
+
             // In this case, your expression will be built like that:
             // QueryString: /Blogs?priority.min=4&isPublished=false
             // x => x.Priority > 4 || x.IsPublished == false
