@@ -71,7 +71,7 @@ public class BlogsController : ControllerBase
 ```
 
 ## Case 2 (From-Query)
-- You can define combining from code
+- You can define combining from query string
 
 ```csharp
 public class BlogsController : ControllerBase
