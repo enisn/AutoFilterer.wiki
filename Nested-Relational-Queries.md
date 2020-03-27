@@ -43,6 +43,17 @@ pulic class CommentFilterDto : FilterBase
 }
 ```
 
+- Just apply filter to Blogs:
+```csharp
+pulic ActionResult Index([FromQuery]BlogFilterDto filter)
+{
+	using(var db = new MyDbContext())
+	{
+	    var data = db.Blogs.ApplyFilter(filter).Tolist();
+	    return View(data)
+	}
+}
+```
 - You can send following requests to check result. No any include required for filtering! That's awesome!
 
 | QueryString | Generated LINQ |
