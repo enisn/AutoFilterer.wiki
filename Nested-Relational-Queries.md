@@ -1,5 +1,5 @@
 # Summary
-Autofilter supports related entities querying verison `1.1.0` and above. You can filter your One-to-Many, Many-To-Many or One-To-One related entities with nested **FilterBase** objects.
+Autofilter supports related entities querying at version `1.1.0` and above. You can filter your One-to-Many, Many-To-Many or One-To-One related entities with nested **FilterBase** objects.
 
 Let's make an sample.
 
