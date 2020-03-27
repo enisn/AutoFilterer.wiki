@@ -104,5 +104,5 @@ pulic class AuthorFilterDto : FilterBase
 
 | QueryString | Generated LINQ |
 | --- | --- |
-|`Blogs?author.isPremium=True` | `db.Blogs.Where(x => x.Author.IsPremium == true` |
-|`Blogs?author.isPremium=False&author.fullName=John` | `db.Blogs.Where(x => x.Author.IsPremium == false && x.Author.FullName.Contains("John")`
+|`?author.isPremium=True` | `db.Blogs.Where(x => x.Author.IsPremium == true` |
+|`?author.isPremium=False&author.fullName=John` | `db.Blogs.Where(x => x.Author.IsPremium == false && x.Author.FullName.Contains("John")`
