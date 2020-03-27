@@ -58,8 +58,8 @@ pulic ActionResult Index([FromQuery]BlogFilterDto filter)
 
 | QueryString | Generated LINQ |
 | --- | --- |
-|`Blogs?Comments.Language=en` | `db.Blogs.Where(x => x.Comments.Any(a => a.Language == "en"))` |
-| `Blogs?comments.language=en&message=awesome` | `db.Blogs.Where(x => x.Message.Contains("awesome") && x.Comments.Any(a => a.Language == "en"))`
+|`?Comments.Language=en` | `db.Blogs.Where(x => x.Comments.Any(a => a.Language == "en"))` |
+| `?comments.language=en&message=awesome` | `db.Blogs.Where(x => x.Message.Contains("awesome") && x.Comments.Any(a => a.Language == "en"))`
 
 
 # Over Objects
