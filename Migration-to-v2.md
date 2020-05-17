@@ -6,7 +6,7 @@ If you're using `Range<T>` you should change it because it's obsolete now. Repla
 
 But there is a **breaking change**: parameter names:
 
-| Range<T> | OperatorFilter<T> |
+| `Range<T>` | `OperatorFilter<T>` |
 | :---: | :---: |
 | Min | Gte |
 | Max | Lte |
