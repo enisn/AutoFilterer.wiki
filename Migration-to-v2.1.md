@@ -38,3 +38,7 @@ public BookFilter : PaginationFilterBase
     public OperatorFilter<int> Year { get; set; }
 }
 ```
+
+- And they can be send in querystring like:
+
+    [/books?sort=Year&sortBy=Descending](https://autofilterer-showcase.azurewebsites.net/api/Books?sort=Year&sortBy=Descending)
