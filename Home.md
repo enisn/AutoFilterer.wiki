@@ -3,9 +3,6 @@ Welcome to the AutoFilterer wiki!
 ---
 
 Topics:
-Welcome to the AutoFilterer wiki!
-
-Topics:
 - Getting Started
 	- [Set-Up](Set-Up)
 	- [Basics](Basics)
@@ -43,3 +40,7 @@ Topics:
 	- [Custom Expression for Property](Custom-Expression-for-Property)
 		- [Attributes](Custom-Expression-for-Property#attributes)
 		- [Types](Custom-Expression-for-Property#types)
+
+## Migrations
+- [Migration to v2](Migration-to-v2)
+- [Migration to v2.1](Migration to v2.1)
