@@ -43,4 +43,4 @@ Topics:
 
 ## Migrations
 - [Migration to v2](Migration-to-v2)
-- [Migration to v2.1](Migration to v2.1)
+- [Migration to v2.1](Migration-to-v2.1)
