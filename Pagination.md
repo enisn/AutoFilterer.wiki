@@ -1,40 +1,34 @@
-# Working with Pagination
-- Just inherit your Dto from `PaginationFilter` instead of FilterBase:
+# Pasination
+Sorting is easy to implement. You filter object just should inherit from **PaginationFilterBase**.
+After you inherit, PaginationFilterBase applies query, sorting and pagination when you call **ApplyFilter** method.
 
+# Showcase
 
 ```csharp
-//	Inherit from PaginationFilterBase
-public class BlogFilterDto : PaginationFilterBase<Blog>
+[HttpGet]
+public IActionResult Get([FromQuery]BookFilter filter)
 {
-    public int? CategoryId { get; set; }
-    public Range<int> Priority { get; set; }
+    var result = db.Books.ApplyFilter(filter).ToList();
+    return Ok(result);
+}
+```
+
+# Implementation
+You just need to create a Filter object that includes properties which is able to filter.
+
+```csharp
+public class BookFilter : PaginationFilterBase // <-- Just inherit PaginationFilterBase
+{
     public string Title { get; set; }
-    public bool? IsPublished { get; set; }
-    public Range<DateTime> PublishDate { get; set; }
+    public string Author { get; set; }
+    public int? Year { get; set; }
+    // ...
 }
 ```
 
-- And One more thing is required to apply paginations: **Ordering By**
+# Usage
+Now your querystring has 2 more parameter. `page` and `perPage`. 
 
-```csharp
-public class BlogsController : ControllerBase
-{
-    [HttpGet]
-    public IActionResult Get([FromQuery]BlogFilterDto filter)
-    {
-        using(var db = new MyDbContext())
-        {
-            // You just need to apply an ordering before calling ApplyFilterTo() method
-            var blogList = db.Blogs.OrderByDescending(o => o.PublishDate).ApplyFilter(filter).ToList();
-            return Ok(blogList);
-        }
-    }
-}
-```
-
-- You can use `page` and `perPage` querystring parameters with all other parameters:
-  - `/Blogs?page=2`
-  - `/Blogs?perPage=10`
-  - `/Blogs?perPage=10&page=2`
-  - `/Blogs?perPage=2&page=3&priority.min=3&title=h`
-***
+- `/books?page=2`
+- `/books?perPage=16`
+- `/books?page=2&perPage=16`
