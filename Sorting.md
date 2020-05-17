@@ -1,6 +1,6 @@
 # Sorting
 Sorting is easy to implement. You filter object just should inherit from **OrderableFilterBase**.
-After you inherit, OrderableFilterBase applies query and sorting when you call **ApplyFilter** method.
+After you inherit, OrderableFilterBase applies `query` and `sorting` when you call **ApplyFilter** method.
 
 # Showcase
 
