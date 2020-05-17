@@ -14,6 +14,9 @@ Topics:
 
 	- [Nested-Relational Queries](Nested-Relational-Queries)
 	- [Combine Parameters (OR / AND)](Combine-Parameters-(Or-And))
+- [Advanced Queries](Advanced-Queries)
+	- [OperatorFilter](OperatorFilter)
+	- [StringFilter](StringFilter)
 - Other
 	- [Using Without AspNet](Using-Without-AspNet)
 
