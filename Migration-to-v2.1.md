@@ -17,7 +17,7 @@ db.Books.ApplyFilter(filter).ToList();
 
 And your filter object:
 ```csharp
-public BookFilter : PaginationFilterBase
+public class BookFilter : PaginationFilterBase
 {
     public BookFilter()
     {
