@@ -39,6 +39,6 @@ public BookFilter : PaginationFilterBase
 }
 ```
 
-- And they can be send in querystring like:
+- And they can be sent different values in querystring like:
 
-    [/books?sort=Year&sortBy=Descending](https://autofilterer-showcase.azurewebsites.net/api/Books?sort=Year&sortBy=Descending)
+    [/books?sort=TotalPage&sortBy=Ascending](https://autofilterer-showcase.azurewebsites.net/api/Books?sort=Year&sortBy=Descending)
