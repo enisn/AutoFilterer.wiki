@@ -14,7 +14,7 @@ Topics:
 
 	- [Nested-Relational Queries](Nested-Relational-Queries)
 	- [Combine Parameters (OR / AND)](Combine-Parameters-(Or-And))
-- [Advanced Queries](Advanced-Queries)
+- [Advanced Queries](Advanced-Queries) (Client-side queries)
 	- [OperatorFilter](OperatorFilter)
 	- [StringFilter](StringFilter)
 - Other
