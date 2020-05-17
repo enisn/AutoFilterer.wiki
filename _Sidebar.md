@@ -4,6 +4,11 @@ Topics:
 - Getting Started
 	- [Set-Up](Set-Up)
 
+- Operations
+	- [Filtering](Filtering)
+	- [Sorting](Sorting)
+	- [Pagination](Pagination)
+
 - Usage
 	- [Basics](Basics)
 	- [String Comparisons](String-Comparisons)
