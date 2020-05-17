@@ -3,7 +3,7 @@ AutoFilterer aims to keep strong type models and just removes complicated algori
 
 # Showcase
 
-```chsarp
+```csharp
 [HttpGet]
 public IActionResult Get([FromQuery]BookFilter filter)
 {
@@ -15,7 +15,7 @@ public IActionResult Get([FromQuery]BookFilter filter)
 # Implementation
 You just need to create a Filter object that includes properties which is able to filter.
 
-```chsarp
+```csharp
 public class BookFilter : FilterBase // <-- Just inherit FilterBase
 {
     public string Title { get; set; }
