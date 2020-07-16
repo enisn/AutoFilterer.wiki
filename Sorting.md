@@ -26,6 +26,8 @@ public class BookFilter : OrderableFilterBase // <-- Just inherit OrderableFilte
 }
 ```
 
+Your query is still filterable. This adds sorting onto filterable object.
+
 # Usage
 Now your querystring has 2 more parameter. `sort` and `sortBy`. 
 
