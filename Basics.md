@@ -15,7 +15,7 @@ public class Blog
 - Let's create a filtering DTO like that:
 
 ```csharp
-public class BlogFilterDto : FilterBase<Blog>
+public class BlogFilterDto : FilterBase
 {
     public int CategoryId { get; set; }
     public int Priority { get; set; }
