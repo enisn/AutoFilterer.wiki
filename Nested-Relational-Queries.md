@@ -90,7 +90,7 @@ pulic class BlogFilterDto : FilterBase
 {
     public int? CategoryId { get; set; }
     public string Title { get; set; } 
-    public AuthorFilterDto Comments { get; set; } // Be careful, it's not a collection and same name with entity.
+    public AuthorFilterDto Author { get; set; } // Be careful, it's not a collection and same name with entity.
 }
 pulic class AuthorFilterDto : FilterBase
 {
