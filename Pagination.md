@@ -26,6 +26,8 @@ public class BookFilter : PaginationFilterBase // <-- Just inherit PaginationFil
 }
 ```
 
+Your query is still filterable and orderable.
+
 # Usage
 Now your querystring has 2 more parameter. `page` and `perPage`. 
 
