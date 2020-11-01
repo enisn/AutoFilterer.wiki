@@ -49,3 +49,10 @@ public class BlogsController : ControllerBase
   * `/Blogs?IsPublished=True&Priority=5&CategoryId=1`
 
 ***
+
+## What is next?
+You may also see:
+
+- [Filtering](Filtering)
+- [Sorting](Sorting)
+- [Pagination](Pagination)
