@@ -34,3 +34,9 @@ Now your querystring has 2 more parameter. `page` and `perPage`.
 - `/books?page=2`
 - `/books?perPage=16`
 - `/books?page=2&perPage=16`
+
+***
+## What is next?
+You may also see:
+
+- [String Comparisons](String-Comparisons)
