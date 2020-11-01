@@ -34,3 +34,11 @@ Now your querystring has 2 more parameter. `sort` and `sortBy`.
 - `/books?sort=Title`
 - `/books?sort=Title&sortBy=Ascending`
 - `/books?sort=Title&sortBy=Descending`
+
+
+***
+## What is next?
+You may also see:
+
+- [Filtering](Filtering)
+- [Pagination](Pagination)
