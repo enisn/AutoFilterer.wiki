@@ -26,3 +26,10 @@ public class BookFilter : FilterBase // <-- Just inherit FilterBase
 }
 ```
 
+
+***
+## What is next?
+You may also see:
+
+- [Sorting](Sorting)
+- [Pagination](Pagination)
