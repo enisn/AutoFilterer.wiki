@@ -17,8 +17,8 @@ public class Blog
 ```csharp
 public class BlogFilterDto : FilterBase
 {
-    public int CategoryId { get; set; }
-    public int Priority { get; set; }
+    public int? CategoryId { get; set; }
+    public int? Priority { get; set; }
     public bool? IsPublished { get; set; }
 }
 ```
