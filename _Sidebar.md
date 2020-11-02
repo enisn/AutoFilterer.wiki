@@ -15,6 +15,7 @@ Topics:
 	- [Working with Range](Working-with-Range)
 	- [Pagination](Pagination)
 	- [Operator Comparisons (==, !=, >, < >=, <=)](Operator-Comparisons)
+	- [Array Search](Array-Search)
 
 - Dynamics
 	- [Advanced Queries](Advanced-Queries)
