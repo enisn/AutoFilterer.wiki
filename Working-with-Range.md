@@ -24,7 +24,7 @@ public class Blog
 public class BlogFilterDto : FilterBase<Blog>
 {
     public int? CategoryId { get; set; }
-    public Range<int> Priority { get; set; } // <-- Careful! Do not use nullable Types as Generic Type parameter
+    public Range<int> Priority { get; set; }
     public string Title { get; set; }
     public bool? IsPublished { get; set; }
 
