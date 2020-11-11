@@ -34,6 +34,7 @@ public class BlogFilterDto : FilterBase<Blog>
 {
     public int? CategoryId { get; set; }
     public int? Priority { get; set; }
+    // Use following attribute to define how to compare strings.
     [StringFilterOptions(StringFilterOption.Contains)]
     public string Title { get; set; }
     public bool? IsPublished { get; set; }
