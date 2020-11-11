@@ -48,3 +48,7 @@ public class BlogFilterDto : FilterBase<Blog>
   * `/Blogs?Title=a`
 
 ***
+
+### What's next?
+You may also see:
+- [Working with Range](Working-with-Range)
