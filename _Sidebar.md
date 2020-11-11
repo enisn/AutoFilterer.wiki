@@ -4,6 +4,7 @@ Topics:
 - Getting Started
 	- [Set-Up](Set-Up)
 	- [Basics](Basics)
+	- [LIVE DEMO](https://autofilterer-showcase.herokuapp.com/swagger/index.html#/)
 
 - Operations
 	- [Filtering](Filtering)
