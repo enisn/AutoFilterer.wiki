@@ -8,7 +8,7 @@ public class Blog
 {
     public string BlogId { get; set; }
     public int CategoryId { get; set; }
-    public string Title { get; set; } // <-- We'll work on this string field
+    public string Title { get; set; } // <-- We'll work on this string property
     public int Priority { get; set; }
     public bool IsPublished { get; set; }
     public DateTime PublishDate { get; set; }
@@ -18,7 +18,7 @@ public class Blog
 - And of course add DTO too
 
 ```csharp
-public class BlogFilterDto : FilterBase<Blog>
+public class BlogFilterDto : FilterBase
 {
     public int? CategoryId { get; set; }
     public int? Priority { get; set; }
