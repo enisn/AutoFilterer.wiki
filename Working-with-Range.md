@@ -18,8 +18,6 @@ public class Blog
 
 - Just use following `Range<T>` type in your DTO:
 
-> **WARNING:** Do not use nullable types as generic type parameter in `Range<T>` if your entity property isn't nullable. Use same type with your entity. If your property is already nullable in entity, it's ok. Just use same type with model with Range
-
 ```csharp
 public class BlogFilterDto : FilterBase
 {
