@@ -11,17 +11,19 @@ Topics:
 	- [Sorting](Sorting)
 	- [Pagination](Pagination)
 
-- Statics
-	- [String Comparisons](String-Comparisons)
-	- [Working with Range](Working-with-Range)
-	- [Pagination](Pagination)
-	- [Operator Comparisons (==, !=, >, < >=, <=)](Operator-Comparisons)
-	- [Array Search](Array-Search)
-
-- Dynamics
+- Topics
 	- [Advanced Queries](Advanced-Queries)
+	- [Operator Comparisons (==, !=, >, < >=, <=)](Operator-Comparisons)
+
+- Attributes
+	- [Array Search](Array-Search)
+	- [String Comparisons](String-Comparisons)
+	- [Operator Comparison](OperatorComparison)
+
+- Types
 	- [OperatorFilter](OperatorFilter)
 	- [StringFilter](StringFilter)
+	- [Working with Range](Working-with-Range)
 
 - Advanced Queries
 	- [Combine Parameters (OR / AND)](Combine-Parameters-(Or-And))
