@@ -51,4 +51,5 @@ public class BlogFilterDto : FilterBase<Blog>
 
 ### What's next?
 You may also see:
+- [String Filter](StringFilter) _(Let your client decide comparison)_
 - [Working with Range](Working-with-Range)
