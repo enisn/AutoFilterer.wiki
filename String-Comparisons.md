@@ -30,7 +30,7 @@ public class BlogFilterDto : FilterBase
 - Let's add `StringFilterOptions` attribute on the string field to search as **Contains** instead of exact value:
 
 ```csharp
-public class BlogFilterDto : FilterBase<Blog>
+public class BlogFilterDto : FilterBase
 {
     public int? CategoryId { get; set; }
     public int? Priority { get; set; }
