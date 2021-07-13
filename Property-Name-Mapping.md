@@ -22,3 +22,29 @@ public class BookFilter : FilterBase
     public string Search { get; set; }
 }
 ```
+
+- You can define multiple CompareTo with different logics
+
+```csharp
+public class MultipleTypeCompareToAndComparisonFilter : FilterBase
+{
+    [CompareTo(typeof(ToLowerContainsComparisonAttribute), nameof(Book.Title))]
+    // The 'CombineWith' parameter will be applied between itself and attribute before.
+    [CompareTo(typeof(EndsWithAttribute), nameof(Book.Author), CombineWith = CombineType.And)]
+    public string Search { get; set; }
+
+    public class EndsWithAttribute : StringFilterOptionsAttribute
+    {
+        public EndsWithAttribute() : base(StringFilterOption.EndsWith, StringComparison.InvariantCultureIgnoreCase)
+        {
+        }
+    }
+}
+```
+This query will create something like that:
+```csharp
+db.Books.Where(x =>
+                    x.Title.ToLower().Contains(filter.Search.ToLower())
+                    && x.Author.EndsWith(filter.Search, StringComparison.InvariantCultureIgnoreCase));
+```
+
