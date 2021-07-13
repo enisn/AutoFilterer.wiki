@@ -36,7 +36,7 @@ Topics:
 	- [QueryString](Customization-of-QueryString)
 	- [Pagination Parameters](Customizing-Pagination-Parameters)
 	- [Sorting Parameters](Customizing-Sorting-Parameters)
-	- [Property Name Mapping](Property-Name-Mapping)
+	- [Property Name Mapping](Property-Name-Mapping---CompareTo)
 
 - Extending Library
 	- [Custom Expression for Property](Custom-Expression-for-Property)
