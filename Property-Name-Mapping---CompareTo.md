@@ -1,6 +1,7 @@
 # Property Name Mapping
 You may want to set which property from filter should be searched in which property in model. You can use `[CompareTo]` attribute to define property names in model.
 
+### Compare to Multiple Entity Properies
 - Property name/names can be defined via `CompareTo` attribute:
 
 ```csharp
@@ -12,6 +13,7 @@ public class BookFilter : FilterBase
 }
 ```
 
+### Combination Type of Comparions
 - You can define combination type between multiple parameters
 
 ```csharp
@@ -23,6 +25,7 @@ public class BookFilter : FilterBase
 }
 ```
 
+### Combining CompareTo
 - You can define multiple CompareTo with different logics
 
 ```csharp
