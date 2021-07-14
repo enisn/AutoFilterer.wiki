@@ -25,7 +25,7 @@ public class BookFilter : FilterBase
 }
 ```
 
-### Combining CompareTo
+### Using Multiple CompareTo
 - You can define multiple CompareTo with different logics
 
 ```csharp
