@@ -22,7 +22,7 @@ public class BookFilter : FilterBase // <-- Just inherit FilterBase
     public string Author { get; set; }
     public int? Year { get; set; } // <-- ValueTypes must be nullable
     // ...
-    // Only written properties can be filterable
+    // Only written properties are filterable
 }
 ```
 
