@@ -1,5 +1,5 @@
 # Summary
-Autofilter supports related entities querying at version `1.1.0` and above. You can filter your One-to-Many, Many-To-Many or One-To-One related entities with nested **FilterBase** objects.
+Autofilter supports related entities querying at version `1.1.0` and above. You can filter your One-to-Many, Many-To-Many, or One-To-One related entities with nested **FilterBase** objects.
 
 Let's make a sample.
 
@@ -8,14 +8,14 @@ Let's make a sample.
 
 - Entity class anatomy:
 ```csharp
-pulic class Blog
+public class Blog
 {
     public string BlogId { get; set; }
     public int CategoryId { get; set; }
     public string Title { get; set; } 
     public virtual ICollection<Comment> Comments { get; set; } // We'll work on this field
 }
-pulic class Comment
+public class Comment
 {
     public string CommentId { get; set; }
     public string BlogId { get; set; }
@@ -29,13 +29,13 @@ pulic class Comment
 
 ```csharp
 
-pulic class BlogFilterDto : FilterBase
+public class BlogFilterDto : FilterBase
 {
     public int? CategoryId { get; set; }
     public string Title { get; set; } 
     public CommentFilterDto Comments { get; set; } // Be careful, it's not a collection and same name with entity.
 }
-pulic class CommentFilterDto : FilterBase
+public class CommentFilterDto : FilterBase
 {
     public string Language { get; set; }
     [StringFilterOptions(StringFilterOption.Contains)]
