@@ -83,7 +83,7 @@ pulic class Author
 }
 ```
 
-- Let's create a dto to filter by `Language` property.
+- Let's create a dto to filter by `IsPremium` and `FullName` property of Author.
 
 ```csharp
 pulic class BlogFilterDto : FilterBase
