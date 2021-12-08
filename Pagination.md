@@ -38,5 +38,5 @@ Now your querystring has 2 more parameter. `page` and `perPage`.
 ***
 ## What is next?
 You may also see:
-
+- [Customizing Pagination Parameters Names](Customizing-Pagination-Parameters)
 - [String Comparisons](String-Comparisons)
