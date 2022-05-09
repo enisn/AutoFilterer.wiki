@@ -1,5 +1,5 @@
 # Basics
-- Let say you have a Model like that:
+- Let's say you have an Entity like that:
 
 ```csharp
 public class Blog
